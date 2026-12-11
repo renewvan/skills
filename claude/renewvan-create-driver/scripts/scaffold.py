@@ -8,7 +8,7 @@ checkout of it and runs its `scripts/scaffold.py` with the same arguments. Looku
 2. a `driver-template` directory next to the current directory or next to this skills checkout
 3. a shallow clone of https://github.com/renewvan/driver-template into a temp directory
 
-Usage: scaffold.py <entity-slug> <entity-title> <description> <target-dir>
+Usage: scaffold.py [--owner <owner>] <entity-slug> <entity-title> <description> <target-dir>
 """
 
 from __future__ import annotations

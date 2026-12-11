@@ -35,6 +35,9 @@ decisions):
 - **Target directory**. Default: a `driver-<entity>` sibling next to whichever
   `renewvan/*` repo the agent is currently in (e.g. `../driver-gps` next to
   `hub`) — ask only if that default is ambiguous.
+- **Owner** (optional): the GitHub user or org the repo will live under.
+  Default `renewvan`; ask only if the user says it is not a Renewvan repo. It
+  sets the manifest `source` URL (`https://github.com/<owner>/driver-<entity>`).
 - **Publish to GitHub?** If yes, needs `gh` authenticated against the
   `renewvan` org (`gh auth status`); if no org access, scaffold locally only
   and say so.
@@ -42,7 +45,7 @@ decisions):
 ## Step 2 — Generate
 
 ```
-python3 scripts/scaffold.py <entity-slug> "<Entity Title>" "<description>" <target-dir>
+python3 scripts/scaffold.py [--owner <owner>] <entity-slug> "<Entity Title>" "<description>" <target-dir>
 ```
 
 Resolve `scripts/scaffold.py` against this skill's own directory (the directory
